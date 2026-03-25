@@ -1,0 +1,45 @@
+Here are 15 "write it yourself" challenges using `match`-`case` — simple and beginner friendly!
+
+**Group 1 — Basic (Q1–Q5)**
+
+1. A variable `day = "Monday"` — print `"Start of week"` if it's Monday, `"Other day"` for anything else.
+
+2. A variable `num = 5` — print `"five"` if it's 5, `"ten"` if it's 10, `"unknown"` for anything else.
+
+3. A variable `color = "red"` — print `"stop"` for red, `"go"` for green, `"slow"` for yellow.
+
+4. A variable `season = "winter"` — print `"cold"` for winter, `"hot"` for summer, `"mild"` for anything else.
+
+5. A variable `lang = "Python"` — print `"snake!"` if it's Python, `"coffee!"` if it's Java, `"web!"` if it's JavaScript.
+
+---
+
+**Group 2 — Intermediate (Q6–Q10)**
+
+6. A variable `score = 95` — print `"excellent"` if above 90 (use a guard with `if`), `"ok"` for anything else.
+
+7. A variable `point = (0, 0)` — print `"origin"` if it's `(0,0)`, `"on x-axis"` if y is 0, `"on y-axis"` if x is 0.
+
+8. A variable `cmd = "quit"` — print `"Bye!"` if the value is `"quit"`, `"exit"`, or `"q"` (use OR pattern).
+
+9. A variable `items = [1, 2, 3]` — match the list and print the first element and the rest separately.
+
+10. A variable `user = {"role": "admin"}` — print `"welcome admin"` if role is admin, `"access denied"` for anything else.
+
+---
+
+**Group 3 — A little tricky (Q11–Q15)**
+
+11. A variable `val = None` — print `"empty"` if it's `None`, `"has value"` for anything else.
+
+12. A variable `status = True` — print `"active"` if `True`, `"inactive"` if `False`.
+
+13. A variable `data = [10, 20, 30, 40]` — match only the first item and ignore the rest using `*_`.
+
+14. A variable `n = 7` — use a capture variable inside case to print `"Got: 7"`.
+
+15. A variable `temp = 38` — print `"freezing"` if below 0 (guard), `"normal"` if between 20–30 (guard), `"hot"` for anything else.
+
+---
+
+Try writing each one in Python yourself — when you're done, share your code and I'll review it!
